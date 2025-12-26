@@ -1,0 +1,7 @@
+{
+  "name": "Professional CV Architect",
+  "description": "A sophisticated AI-powered CV/Resume builder with 1:1 high-fidelity export to PDF and DOCX. Features a clean three-column layout and an integrated AI writing assistant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
